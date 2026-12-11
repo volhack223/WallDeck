@@ -25,6 +25,9 @@
   <b>Closed-Source · Free Forever · Ad-Free · Not for Resale</b>
 </p>
 
+> 🐾 **Meow~ Welcome to WallDeck's secret hideout! I'm Jimi, your catgirl mascot!**  
+> Want silky-smooth **120Hz live wallpapers** on Android, direct access to **Steam Workshop**, and breathing animated effects for your own favorite gallery photos? Leave it to Jimi and WallDeck~ ✨
+
 > [!IMPORTANT]
 > **Direct Steam & Workshop Access**: Built-in local CM node caching and dual-route concurrent racing enable fast, reliable login, browsing, and 8-thread Workshop downloads without extra accelerators.
 >
@@ -33,9 +36,9 @@
 > 2. Your Steam account must own an official copy of **Wallpaper Engine**.
 
 > [!WARNING]
-> **Official Distribution & Anti-Resale Notice**:
-> - WallDeck is independently developed by **[volhack223](https://github.com/volhack223)** and distributed **free forever** (this repository hosts official signed APK releases and issue tracking only; source code is not public).
-> - **There are no paid groups, license keys, memberships, or paid download services.** If you paid anyone for this app, request a refund and report the seller immediately.
+> **💢 Jimi's Hiss Warning (Official Distribution & Anti-Resale)**:
+> - WallDeck is independently developed by **[volhack223](https://github.com/volhack223)** and currently released as a **closed-source, permanently free** app to prevent unauthorized repackaging and resale. **Open-sourcing may be considered in the future depending on project maturity and community feedback.**
+> - **There are no paid groups, license keys, memberships, or paid download services.** If someone charged you for this app, they are an unauthorized reseller—request a refund and report them immediately!
 > - Download only from **[Releases](https://github.com/volhack223/WallDeck/releases)** and verify the SHA-256 checksum before installing. If a red unofficial-signature/tamper warning banner appears at the top of the app, uninstall it immediately.
 
 > **Disclaimer**: WallDeck is an unofficial, independent free utility for legitimate Steam owners. It is not affiliated with Valve, Steam, or Wallpaper Engine, and provides no pirated content or DRM bypass.
@@ -89,12 +92,12 @@ Create multiple rotation playlists with independent home/lock screen assignments
 
 ## Bug Reports & Feedback
 
-If you run into crashes, login errors, or rendering glitches, please open an issue on **[Issues](https://github.com/volhack223/WallDeck/issues)**:
+Run into a crash, login snag, or rendering quirk? Let Jimi and the author know on **[Issues](https://github.com/volhack223/WallDeck/issues)**:
 1. Go to the **Account** tab and find the **Feedback & Error Logs** card at the bottom;
 2. Tap **Export Error Log (.txt)** (account tokens are automatically redacted — only device model, app version, and error traces are included);
 3. Attach your device model, Android version, steps to reproduce, and the exported `.txt` log to the issue.
 
-## Author
+## Author & Open-Source Plan
 
 - Author: [volhack223](https://github.com/volhack223)
-- WallDeck is distributed as a closed-source, permanently free app. Stars are welcome; repackaging, watermark removal, or commercial resale is strictly prohibited.
+- Currently distributed as a closed-source, permanently free app (repackaging, watermark removal, and commercial resale are strictly prohibited). **Open-sourcing may be considered in the future as the project matures.** If you enjoy WallDeck, drop a Star to treat Jimi to a dried fish snack! 🐾
