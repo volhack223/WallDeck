@@ -5,6 +5,21 @@
 <h1 align="center">WallDeck</h1>
 
 <p align="center">
+  <b>简体中文</b> | <a href="README.en.md">English</a> | <a href="README.ja.md">日本語</a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/volhack223/WallDeck/releases/latest">
+    <img src="https://img.shields.io/github/v/release/volhack223/WallDeck?style=flat-square&color=0969da&label=Release" alt="Latest Release" />
+  </a>
+  <a href="https://github.com/volhack223/WallDeck/releases">
+    <img src="https://img.shields.io/github/downloads/volhack223/WallDeck/total?style=flat-square&color=8250df&label=Downloads" alt="Total Downloads" />
+  </a>
+  <img src="https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android 8.0+" />
+  <img src="https://img.shields.io/badge/Free-No%20Ads-1f883d?style=flat-square" alt="Free & No Ads" />
+</p>
+
+<p align="center">
   面向 Android 的高帧率（120Hz）动态壁纸与 Steam 创意工坊独立客户端<br/>
   支持 <b>Web 互动壁纸 · 视频壁纸 · Scene 场景 · 本地图片动态化 · 桌面/锁屏独立轮播</b><br/>
   <b>独立闭源 · 永久免费 · 无广告 · 严禁倒卖</b>
@@ -21,7 +36,7 @@
 > **防倒卖与唯一官方渠道声明**：
 > - 本软件由 **[volhack223](https://github.com/volhack223)** 个人开发并**永久免费发布**（本仓库仅用于发布官方 APK 安装包与收集 Issues 反馈，不公开源代码）。
 > - **无任何付费群、卡密、会员、代下或二次收费渠道**。若你在闲鱼、小红书、淘宝、网盘群或第三方网站付费购买了本软件，说明你遇到了倒卖者，请立即申请退款并举报。
-> - 请仅从本仓库 **[Releases](https://github.com/volhack223)** 下载官方安装包，并核对下方 SHA-256 校验值；如 App 顶部弹出红色「非官方签名/篡改警告」，请立即卸载。
+> - 请仅从本仓库 **[Releases](https://github.com/volhack223/WallDeck/releases)** 下载官方安装包，并核对发布页提供的 SHA-256 校验值；如 App 顶部弹出红色「非官方签名/篡改警告」，请立即卸载。
 
 > **免责声明**：本软件为非官方独立免费工具，仅限正版 Steam 用户自用，与 Valve、Steam 及 Wallpaper Engine 官方无任何隶属关系，不提供任何壁纸资源分流或破解功能。
 
@@ -62,7 +77,7 @@
 
 ## 下载与安装
 
-1. 前往本仓库右侧 **Releases** 页面，下载最新版本的 `WallDeck-vX.Y.Z.apk`。
+1. 前往本仓库 **[Releases](https://github.com/volhack223/WallDeck/releases)** 页面，下载最新版本的 `WallDeck-vX.Y.Z-release.apk`。
 2. 核对下载文件的 **SHA-256 校验值** 与 Release 说明页完全一致后再安装（防第三方改包）。
 3. 在 **「账号」** 页面登录已购买正版 **Wallpaper Engine** 的 Steam 账号并完成授权。
 4. 在 **「创意工坊」** 直接搜索下载心仪壁纸，或在 **「本地库」** 点击 **「导入本地」** 批量导入手机相册图片、视频或 ZIP 包。
@@ -74,7 +89,7 @@
 
 ## 问题反馈（附报错日志）
 
-如遇到闪退、登录失败或壁纸渲染异常，欢迎在 **[Issues](https://github.com/volhack223)** 提交反馈：
+如遇到闪退、登录失败或壁纸渲染异常，欢迎在 **[Issues](https://github.com/volhack223/WallDeck/issues)** 提交反馈：
 1. 打开 App 进入 **「账号」** 页底部 **「问题反馈与报错日志」** 卡片；
 2. 点击 **「导出报错日志 (.txt)」**（已自动对账号凭证脱敏，仅包含设备型号、版本与异常记录）；
 3. 提交 Issue 时附上手机型号、系统版本、复现步骤及导出的 `.txt` 日志文件，方便快速定位修复。
