@@ -20,49 +20,63 @@
 </p>
 
 <p align="center">
-  High-refresh-rate (120Hz) Live Wallpaper & Standalone Steam Workshop Client for Android<br/>
-  Supports <b>Interactive Web · Video · Scene · Animated Local Photos · Independent Home/Lock Playlists</b><br/>
+  High-refresh-rate (120Hz) Live Wallpaper & Standalone Steam Workshop Client for Android (now at <b>v1.18.2</b>)<br/>
+  <b>Direct Steam Workshop · Interactive Web · Gesture Video Player · Scene · Favorites & Multi-Playlists</b><br/>
   <b>Closed-Source · Free Forever · Ad-Free · Not for Resale</b>
 </p>
 
 > 🐾 **Meow~ Welcome to WallDeck's secret hideout! I'm Jimi, your catgirl mascot!**  
-> Want silky-smooth **120Hz live wallpapers** on Android, direct access to **Steam Workshop**, and breathing animated effects for your own favorite gallery photos? Leave it to Jimi and WallDeck~ ✨
+> Want silky-smooth **120Hz live wallpapers** on Android, direct access to **Steam Workshop** right on your phone without a PC, plus interactive Web, cinema-grade gesture video, and Scene wallpapers? Leave it to Jimi and **WallDeck v1.18.2**~ ✨
 
 > [!IMPORTANT]
-> **Direct Steam & Workshop Access**: Built-in local CM node caching and dual-route concurrent racing enable fast, reliable login, browsing, and 8-thread Workshop downloads without extra accelerators.
+> **Direct Steam & Workshop Access**: Built-in local CM node caching and optional domestic CDN acceleration enable fast login (password / Steam Guard / email code / QR), browsing, and 8-thread Workshop downloads right on your phone.
 >
 > **Requirements**:
-> 1. Sign in and authorize WallDeck on the **Account** tab (credentials are encrypted locally on your device and never uploaded to third-party servers).
+> 1. Sign in and authorize WallDeck under **Settings → Steam Account & Workshop** (credentials are encrypted locally on your device and never uploaded to third-party servers).
 > 2. Your Steam account must own an official copy of **Wallpaper Engine**.
 
 > [!WARNING]
 > **💢 Jimi's Hiss Warning (Official Distribution & Anti-Resale)**:
 > - WallDeck is independently developed by **[volhack223](https://github.com/volhack223)** and currently released as a **closed-source, permanently free** app to prevent unauthorized repackaging and resale. **Open-sourcing may be considered in the future depending on project maturity and community feedback.**
-> - **There are no paid groups, license keys, memberships, or paid download services.** If someone charged you for this app, they are an unauthorized reseller—request a refund and report them immediately!
-> - Download only from **[Releases](https://github.com/volhack223/WallDeck/releases)** and verify the SHA-256 checksum before installing. If a red unofficial-signature/tamper warning banner appears at the top of the app, uninstall it immediately.
+> - **There are no paid groups, license keys, memberships, or paid download services.** If someone charged you for this app, request a refund and report them immediately!
+> - Download only from **[Releases](https://github.com/volhack223/WallDeck/releases)** and verify the SHA-256 checksum before installing.
 
 > **Disclaimer**: WallDeck is an unofficial, independent free utility for legitimate Steam owners. It is not affiliated with Valve, Steam, or Wallpaper Engine, and provides no pirated content or DRM bypass.
 
 ---
 
+## Core Highlight: Direct Steam Workshop & Smart Download Center
+
+Browse, download, and apply official Workshop wallpapers directly on your phone — no PC transfer required:
+
+- **Full Workshop Search & Multi-Filters**: Filter by type (Web / Video / Scene / Image), resolution (4K / 2K / 1080P / Dynamic), trending period (Today / Week / Month / 3M / 6M / Year), top rated, most subscribed, and latest updates.
+- **Author Works & Direct Workshop ID**: Tap any creator's name to browse all their works, or paste a Workshop ID/link directly into the Download Center.
+- **1 / 2 / 3 / 4-Column Layouts**: Switch effortlessly between large previews and dense grids in both Workshop and Local Library, with green downloaded badges.
+- **8-Thread Download / 6-Thread Unpack & Visual Download Center (v1.18.2)**:
+  - Customize concurrent downloads (**1–3 simultaneous tasks**) with automatic queuing and fault-tolerant auto-skip + one-tap retry;
+  - Live progress cards appear right at the top of your Local Library;
+  - Download History displays lightweight **static first-frame thumbnails**, file size, type, and timestamp at a glance.
+
+---
+
 ## Feature Showcase
 
-### 1. Live Desktop Effects & Free Composition
-120Hz home and lock screen rendering. Local images, videos, and Scene wallpapers support single-finger pan, pinch-to-zoom, and free-angle rotation, plus gyroscope parallax, gentle breathing zoom, tap starlight ripples, and 5 ambient particle effects. Scene wallpapers also support real-time property tweaking and per-layer toggling.
+### 1. 120Hz Live Desktop & Free Composition
+120Hz home/lock screen rendering with pinch-to-zoom, drag, free rotation, gyro parallax, breathing zoom, tap ripples, and 5 ambient particles. Scene wallpapers support live property tuning, per-layer toggles, and unpacking original images.
 
 | Desktop Wallpaper Settings & Effects | Adaptive Composition (Pinch Zoom / Rotate) |
 | :---: | :---: |
 | <img src="docs/images/01_desktop_effects.jpg" alt="Desktop Settings and Effects" width="260" /> | <img src="docs/images/02_adaptive_composition.jpg" alt="Adaptive Composition" width="260" /> |
 
 ### 2. Local Library & Direct Steam Workshop
-Both Local Library and Steam Workshop support **1 / 2 / 3 / 4-column** layouts. Filter your local collection by age rating, type, or sort order, and batch-import gallery photos, videos, or ZIP packages. Steam Workshop includes green downloaded badges, 8-thread concurrent downloads (pause / resume / cancel), and notification progress bars.
+Synchronized **1 / 2 / 3 / 4-column** grids, age-rating isolation (Safe / Mature), favorites filter, and quick batch import of local photos, videos, or ZIP packages.
 
 | Local Library (Multi-Column View) | Direct Steam Workshop (Downloaded Badges) | Multi-Filter Workshop Search |
 | :---: | :---: | :---: |
 | <img src="docs/images/03_local_library.jpg" alt="Local Library" width="240" /> | <img src="docs/images/04_workshop_direct.jpg" alt="Steam Workshop" width="240" /> | <img src="docs/images/07_workshop_filters.jpg" alt="Workshop Filters" width="240" /> |
 
-### 3. Playlists & Power Management
-Create multiple rotation playlists with independent home/lock screen assignments, timed or shuffled switching, and audio controls. Built-in real-time power monitoring lets you cap frame rates (120Hz / 60Hz / 30Hz), tune render scale, and automatically enter 0Hz deep sleep when the screen is off or another app is in the foreground.
+### 3. Favorites ♥, Multi-Playlists & Power Management
+Tap the heart ♥ on any wallpaper card to auto-sync it into your **"My Favorites"** playlist; create multiple independent home/lock playlists with seamless auto-stop when switching to a single wallpaper.
 
 | Multi-Playlist Rotation | Power Monitor & FPS / Render Scale |
 | :---: | :---: |
@@ -70,34 +84,21 @@ Create multiple rotation playlists with independent home/lock screen assignments
 
 ---
 
-## Key Features
+## What's New in v1.18.2
 
-- **Direct Steam Workshop Client**: Persistent login, cached CM nodes for instant reconnect, dual-route acceleration, and **8-thread high-speed downloads** with pause/resume/cancel support.
-- **Full Live Wallpaper Engine**: Supports **Interactive Web**, **Video** (portrait/landscape, seek, playback speed, A-B loop), **Scene** (live properties & per-layer toggles), and **animated local photos/videos** (including WebP/GIF).
-- **Flexible Multi-Column Browsing**: Switch seamlessly between **1 / 2 / 3 / 4 columns** in both Local Library and Workshop.
-- **Deep Battery Optimization**: Configurable FPS caps (120Hz / 60Hz / 30Hz), Web render scale (2.0x / 1.5x / 1.0x), low-battery auto-freeze, and zero-power sleep when hidden or screen-off.
-- **Anti-Tamper & Privacy**: Built-in official signature verification; debug logs are hidden by default with one-tap sanitized `.txt` error log export for bug reports.
+- **Unified Compact Floating Toolbar**: Clean dark translucent icon-only toolbar across Video, Scene, and Web previews without obstructing the artwork.
+- **Cinema-Grade Video Gesture Player**: Nonlinear horizontal swipe seek, left-half brightness / right-half volume gestures, A-B loop, playback speed, and gesture lock.
+- **Content Rating Filter & Local Isolation**: Optional age-rating filter in Workshop plus one-tap Safe / Mature separation in Local Library.
+- **Redesigned System-Style Settings & About**: Centralized Steam CDN controls, 120Hz / 90Hz / 60Hz & 0Hz sleep power controls, sanitized `.txt` error log export, per-type storage breakdown with one-tap **Clear All Wallpapers** (with confirmation), and built-in version changelog.
 
 ## Download & Installation
 
-1. Open **[Releases](https://github.com/volhack223/WallDeck/releases)** and download the latest `WallDeck-vX.Y.Z-release.apk`.
-2. Verify that the file's **SHA-256 checksum** matches the value published on the Release page.
-3. Open the **Account** tab and sign in with a Steam account that owns **Wallpaper Engine**.
-4. Download wallpapers directly from **Workshop**, or import local photos, videos, or ZIP packages in **Library**.
-5. Customize framing and effects, then apply to your home screen, lock screen, or both.
+1. Download the latest `WallDeck-vX.Y.Z-release.apk` from **[Releases](https://github.com/volhack223/WallDeck/releases)** and verify its **SHA-256 checksum**.
+2. Sign in under **Settings → Steam Account** with a Steam account that owns **Wallpaper Engine**.
+3. Browse and download from **Workshop**, or import local media in **Library**, then apply to Home/Lock screen.
+4. **System Requirements**: Android 8.0 (API 26)+ (Android 12+ with 120Hz display recommended).
 
-### System Requirements
+## Bug Reports & Author
 
-- Android 8.0 (API 26) or higher (Android 12+ with a 120Hz display recommended)
-
-## Bug Reports & Feedback
-
-Run into a crash, login snag, or rendering quirk? Let Jimi and the author know on **[Issues](https://github.com/volhack223/WallDeck/issues)**:
-1. Go to the **Account** tab and find the **Feedback & Error Logs** card at the bottom;
-2. Tap **Export Error Log (.txt)** (account tokens are automatically redacted — only device model, app version, and error traces are included);
-3. Attach your device model, Android version, steps to reproduce, and the exported `.txt` log to the issue.
-
-## Author & Open-Source Plan
-
-- Author: [volhack223](https://github.com/volhack223)
-- Currently distributed as a closed-source, permanently free app (repackaging, watermark removal, and commercial resale are strictly prohibited). **Open-sourcing may be considered in the future as the project matures.** If you enjoy WallDeck, drop a Star to treat Jimi to a dried fish snack! 🐾
+- Issues & sanitized `.txt` logs: **[Issues](https://github.com/volhack223/WallDeck/issues)** (export under **Settings → Error Logs & Diagnostics**).
+- Author: **[volhack223](https://github.com/volhack223)** — Currently distributed as a closed-source, permanently free app; **open-sourcing may be considered in the future as the project matures.** Drop a Star to treat Jimi to a dried fish snack! 🐾
