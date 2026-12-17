@@ -92,3 +92,7 @@ Features non-linear horizontal scrub seeking, left-half brightness / right-half 
 
 - Author: [volhack223](https://github.com/volhack223)
 - Currently closed-source and permanently free; **open-sourcing will be considered depending on stability and community feedback**. Drop a Star to treat Jimi to a fish snack, meow! 🐾
+
+---
+
+> Independent free release by [volhack223](https://github.com/volhack223) · Free forever · Commercial resale prohibited.
