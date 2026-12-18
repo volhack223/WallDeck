@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/images/banner_v1200.jpg" alt="WallDeck v1.20.0 Banner" width="820" />
+  <img src="docs/images/banner_v1201.jpg" alt="WallDeck v1.20.1 Banner" width="820" />
 </p>
 
 <h1 align="center">WallDeck</h1>
@@ -20,13 +20,13 @@
 </p>
 
 <p align="center">
-  Android 向け高リフレッシュレート（120Hz）ライブ壁紙 &amp; Steam ワークショップ独立クライアント（<b>v1.20.0</b> 対応）<br/>
+  Android 向け高リフレッシュレート（120Hz）ライブ壁紙 &amp; Steam ワークショップ独立クライアント（<b>v1.20.1</b> 対応）<br/>
   <b>スマホ直結 Steam ワークショップ · 8 スレッド高速ダウンロード · Web インタラクティブ · シネマ級動画ジェスチャー · Scene · お気に入り♥＆マルチプレイリスト</b><br/>
   <b>個人開発 · 永久無料 · 広告なし · 転売厳禁</b>
 </p>
 
 > 🐾 **にゃっほー！WallDeck の秘密基地へようこそ、看板猫娘の「ジーミー（姫咪）」だよ～**  
-> PC を起動せずにスマホから直接 **Steam ワークショップ** を探索＆高速ダウンロードして、**120Hz ヌルヌル動作** のライブ壁紙を楽しみたい？新しく進化した **WallDeck v1.20.0** に全部おまかせにゃ！✨
+> PC を起動せずにスマホから直接 **Steam ワークショップ** を探索＆高速ダウンロードして、**120Hz ヌルヌル動作** のライブ壁紙を楽しみたい？新しく進化した **WallDeck v1.20.1** に全部おまかせにゃ！✨
 
 > [!IMPORTANT]
 > **スマホ直結 Steam ＆ ワークショップ対応**：CM ノードキャッシュと高速 CDN オプションを内蔵し、パスワード / Steam Guard / メールコード / QR ログインに対応。PC 不要でそのまま 8 スレッド高速ダウンロードが可能です。
@@ -42,16 +42,16 @@
 
 ---
 
-## v1.20.0 新機能スクリーンショット
+## v1.20.1 新機能スクリーンショット
 
 ### 1. ダウンロードセンター・Web インタラクティブ・刷新された設定画面
 同時ダウンロード数（1〜3）制御や ID 直接ダウンロード、音声付き Web インタラクティブ壁紙、120Hz 省電力・ストレージ統計・全壁紙一括削除を備えた新しい設定ページを搭載。
 
-| ダウンロードセンター（1〜3 並列＆ID 直下） | Web インタラクティブ壁紙＆統一ツールバー | v1.20.0 新しい設定と情報ページ |
+| ダウンロードセンター（1〜3 並列＆ID 直下） | Web インタラクティブ壁紙＆統一ツールバー | v1.20.1 新しい設定と情報ページ |
 | :---: | :---: | :---: |
-| <img src="docs/images/08_download_center.jpg" alt="ダウンロードセンター" width="240" /> | <img src="docs/images/09_web_interactive.jpg" alt="Webインタラクティブ壁紙" width="240" /> | <img src="docs/images/11_settings_v118.jpg" alt="v1.20.0設定画面" width="240" /> |
+| <img src="docs/images/08_download_center.jpg" alt="ダウンロードセンター" width="240" /> | <img src="docs/images/09_web_interactive.jpg" alt="Webインタラクティブ壁紙" width="240" /> | <img src="docs/images/11_settings_v118.jpg" alt="v1.20.1設定画面" width="240" /> |
 
-### 2. シネマ級ジェスチャー動画プレビュー（v1.20.0）
+### 2. シネマ級ジェスチャー動画プレビュー（v1.20.1）
 非線形シーク、左画面スワイプで輝度・右画面スワイプで音量調整、A-B 区間リピート、再生速度変更、誤操作防止ロックに対応。
 
 <p align="center">
