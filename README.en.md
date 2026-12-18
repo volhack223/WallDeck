@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/images/banner_v1201.jpg" alt="WallDeck v1.20.1 Banner" width="820" />
+  <img src="docs/images/banner_v1202.jpg" alt="WallDeck v1.20.2 Banner" width="820" />
 </p>
 
 <h1 align="center">WallDeck</h1>
@@ -20,13 +20,13 @@
 </p>
 
 <p align="center">
-  High-Frame-Rate (120Hz) Android Live Wallpaper &amp; Standalone Steam Workshop Client (Updated for <b>v1.20.1</b>)<br/>
+  High-Frame-Rate (120Hz) Android Live Wallpaper &amp; Standalone Steam Workshop Client (Updated for <b>v1.20.2</b>)<br/>
   <b>Direct Mobile Steam Workshop · 8-Thread Download Center · Interactive Web · Cinema Video Gestures · Scene · Favorites &amp; Playlists</b><br/>
   <b>Independently Built · Permanently Free · Ad-Free · Strictly No Resale</b>
 </p>
 
 > 🐾 **Meow~ Welcome to WallDeck's secret hideout! I'm Jimi, your catgirl mascot~**  
-> Want silky-smooth **120Hz live wallpapers** on Android and direct **Steam Workshop** browsing &amp; downloads right on your phone—no PC required—with Interactive Web, Cinema Video Gestures, and Scene wallpapers? Leave it to Jimi and the brand-new **WallDeck v1.20.1**~ ✨
+> Want silky-smooth **120Hz live wallpapers** on Android and direct **Steam Workshop** browsing &amp; downloads right on your phone—no PC required—with Interactive Web, Cinema Video Gestures, and Scene wallpapers? Leave it to Jimi and the brand-new **WallDeck v1.20.2**~ ✨
 
 > [!IMPORTANT]
 > **Direct Mobile Steam &amp; Workshop Access**: Built-in CM node caching and optional domestic CDN acceleration with Password, Steam Guard, Email Code, and QR code login—browse and download at 8-thread speed without turning on a PC.
