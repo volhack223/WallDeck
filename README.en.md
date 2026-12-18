@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/images/banner_v1200.jpg" alt="WallDeck v1.20.0 Banner" width="820" />
+  <img src="docs/images/banner_v1201.jpg" alt="WallDeck v1.20.1 Banner" width="820" />
 </p>
 
 <h1 align="center">WallDeck</h1>
@@ -20,13 +20,13 @@
 </p>
 
 <p align="center">
-  High-Frame-Rate (120Hz) Android Live Wallpaper &amp; Standalone Steam Workshop Client (Updated for <b>v1.20.0</b>)<br/>
+  High-Frame-Rate (120Hz) Android Live Wallpaper &amp; Standalone Steam Workshop Client (Updated for <b>v1.20.1</b>)<br/>
   <b>Direct Mobile Steam Workshop · 8-Thread Download Center · Interactive Web · Cinema Video Gestures · Scene · Favorites &amp; Playlists</b><br/>
   <b>Independently Built · Permanently Free · Ad-Free · Strictly No Resale</b>
 </p>
 
 > 🐾 **Meow~ Welcome to WallDeck's secret hideout! I'm Jimi, your catgirl mascot~**  
-> Want silky-smooth **120Hz live wallpapers** on Android and direct **Steam Workshop** browsing &amp; downloads right on your phone—no PC required—with Interactive Web, Cinema Video Gestures, and Scene wallpapers? Leave it to Jimi and the brand-new **WallDeck v1.20.0**~ ✨
+> Want silky-smooth **120Hz live wallpapers** on Android and direct **Steam Workshop** browsing &amp; downloads right on your phone—no PC required—with Interactive Web, Cinema Video Gestures, and Scene wallpapers? Leave it to Jimi and the brand-new **WallDeck v1.20.1**~ ✨
 
 > [!IMPORTANT]
 > **Direct Mobile Steam &amp; Workshop Access**: Built-in CM node caching and optional domestic CDN acceleration with Password, Steam Guard, Email Code, and QR code login—browse and download at 8-thread speed without turning on a PC.
@@ -45,16 +45,16 @@
 
 ---
 
-## v1.20.0 New Visual Showcase
+## v1.20.1 New Visual Showcase
 
 ### 1. Download Center, Interactive Web &amp; Redesigned Settings
 Manage 1–3 concurrent 8-thread downloads or paste Workshop IDs directly, preview interactive Web wallpapers with audio, and configure Steam CDN nodes, 120Hz power saving, and storage analytics from the redesigned Settings &amp; About page.
 
-| Download Center (1–3 Concurrency &amp; ID Download) | Interactive Web &amp; Unified Floating Toolbar | Redesigned v1.20.0 Settings &amp; About |
+| Download Center (1–3 Concurrency &amp; ID Download) | Interactive Web &amp; Unified Floating Toolbar | Redesigned v1.20.1 Settings &amp; About |
 | :---: | :---: | :---: |
-| <img src="docs/images/08_download_center.jpg" alt="Download Center" width="240" /> | <img src="docs/images/09_web_interactive.jpg" alt="Interactive Web Wallpaper" width="240" /> | <img src="docs/images/11_settings_v118.jpg" alt="v1.20.0 Settings & About" width="240" /> |
+| <img src="docs/images/08_download_center.jpg" alt="Download Center" width="240" /> | <img src="docs/images/09_web_interactive.jpg" alt="Interactive Web Wallpaper" width="240" /> | <img src="docs/images/11_settings_v118.jpg" alt="v1.20.1 Settings & About" width="240" /> |
 
-### 2. Cinema-Grade Gesture Video Player (v1.20.0)
+### 2. Cinema-Grade Gesture Video Player (v1.20.1)
 Features non-linear horizontal scrub seeking, left-half brightness / right-half volume vertical gestures, A-B loop playback, speed control, and gesture lock—paired with a compact dark floating icon toolbar.
 
 <p align="center">
@@ -73,7 +73,7 @@ Features non-linear horizontal scrub seeking, left-half brightness / right-half 
 
 ---
 
-## Key Highlights in v1.20.0
+## Key Highlights in v1.20.1
 
 - **Direct Steam Workshop &amp; Author Works**: Search, filter by type/resolution/trending/rating, browse all works by an author, or download directly by Workshop ID.
 - **8-Thread Download / 6-Thread Extraction**: 1–3 configurable concurrency, auto-skip &amp; one-tap retry, live progress cards in Local Library, and lightweight static first-frame thumbnails in Download History.
