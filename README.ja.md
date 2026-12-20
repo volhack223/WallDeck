@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/images/banner_v1208.jpg" alt="WallDeck v1.20.9 Banner" width="820" />
+  <img src="docs/images/banner_v1.20.9.jpg" alt="WallDeck v1.20.9 Banner" width="820" />
 </p>
 
 <h1 align="center">WallDeck</h1>
