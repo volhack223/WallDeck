@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/images/banner_v1205.jpg" alt="WallDeck v1.20.5 Banner" width="820" />
+  <img src="docs/images/banner_v1206.jpg" alt="WallDeck v1.20.6 Banner" width="820" />
 </p>
 
 <h1 align="center">WallDeck</h1>
@@ -20,13 +20,13 @@
 </p>
 
 <p align="center">
-  面向 Android 的高帧率（120Hz）动态壁纸与 Steam 创意工坊独立客户端（最新功能已同步至 <b>v1.20.5</b>）<br/>
+  面向 Android 的高帧率（120Hz）动态壁纸与 Steam 创意工坊独立客户端（最新功能已同步至 <b>v1.20.6</b>）<br/>
   支持 <b>手机直连 Steam 工坊 · 8 线程下载中心 · Web 互动 · 影院级手势视频 · Scene 场景 · 喜欢收藏与多列表轮播</b><br/>
   <b>独立制作 · 永久免费 · 无广告 · 严禁倒卖</b>
 </p>
 
 > 🐾 **喵呜～欢迎来到 WallDeck 的秘密基地！我是看板娘「姬咪」～**  
-> 想在 Android 手机上丝滑跑满 **120Hz 高刷动态壁纸**、免开电脑直接手机直连 **Steam 创意工坊** 刷图满速下、还能玩到 Web 互动、影院级手势视频与 Scene 场景壁纸吗？交给姬咪和全新升级的 **WallDeck v1.20.5** 就对啦～✨
+> 想在 Android 手机上丝滑跑满 **120Hz 高刷动态壁纸**、免开电脑直接手机直连 **Steam 创意工坊** 刷图满速下、还能玩到 Web 互动、影院级手势视频与 Scene 场景壁纸吗？交给姬咪和全新升级的 **WallDeck v1.20.6** 就对啦～✨
 
 > [!IMPORTANT]
 > **已打通手机直连 Steam 与创意工坊功能**（内置 CM 节点本地缓存 + 国内 CDN 加速节点选项，支持密码 / Steam Guard 令牌 / 邮箱验证码 / 扫码登录，免开电脑、免手动传包即可稳定浏览与 8 线程高速下载）。
