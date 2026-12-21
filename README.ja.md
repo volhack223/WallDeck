@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/images/banner.jpg" alt="WallDeck v1.20.10 Banner" width="820" />
+  <img src="docs/images/banner.jpg" alt="WallDeck v1.20.11 Banner" width="820" />
 </p>
 
 <h1 align="center">WallDeck</h1>
@@ -20,13 +20,13 @@
 </p>
 
 <p align="center">
-  Android 向け高リフレッシュレート（120Hz）ライブ壁紙 &amp; Steam ワークショップ独立クライアント（<b>v1.20.10</b> 対応）<br/>
+  Android 向け高リフレッシュレート（120Hz）ライブ壁紙 &amp; Steam ワークショップ独立クライアント（<b>v1.20.11</b> 対応）<br/>
   <b>スマホ直結 Steam ワークショップ · 8 スレッド高速ダウンロード · Web インタラクティブ · シネマ級動画ジェスチャー · Scene · お気に入り♥＆マルチプレイリスト</b><br/>
   <b>個人開発 · 永久無料 · 広告なし · 転売厳禁</b>
 </p>
 
 > 🐾 **にゃっほー！WallDeck の秘密基地へようこそ、看板猫娘の「ジーミー（姫咪）」だよ～**  
-> PC を起動せずにスマホから直接 **Steam ワークショップ** を探索＆高速ダウンロードして、**120Hz ヌルヌル動作** のライブ壁紙を楽しみたい？新しく進化した **WallDeck v1.20.10** に全部おまかせにゃ！✨
+> PC を起動せずにスマホから直接 **Steam ワークショップ** を探索＆高速ダウンロードして、**120Hz ヌルヌル動作** のライブ壁紙を楽しみたい？新しく進化した **WallDeck v1.20.11** に全部おまかせにゃ！✨
 
 > [!IMPORTANT]
 > **スマホ直結 Steam ＆ ワークショップ対応**：CM ノードキャッシュと高速 CDN オプションを内蔵し、パスワード / Steam Guard / メールコード / QR ログインに対応。PC 不要でそのまま 8 スレッド高速ダウンロードが可能です。
